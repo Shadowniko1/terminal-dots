@@ -1,8 +1,4 @@
-<div align="center">
-  <a href="preview">
-    <img src="https://github.com/Shadowniko1/terminal-dots/blob/main/preview.gif" width="100%" alt="pfps preview">
-  </a>
-</div>
+![preview.gif](https://github.com/Shadowniko1/terminal-dots/blob/main/preview.gif?raw=true)
 
 <h1 align="center">Terminal dots</h1>
 
