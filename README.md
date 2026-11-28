@@ -19,14 +19,20 @@
 ## usage & key-binds
 you can use it as you want, u can modify&customize it as u want and if u want
 
-> Key-binds: 
-> 
-> `1-7`=picks an animation  
-> 
-> `A`=toggles the auto-switch feature  
-> 
-> `SPACE`=pauses the animation/script  
-> 
-> `R`=restart the script/animation  
-> 
-> `Q or ESC`=quit the animation
+key-binds
+| Key | Action |
+|---|---|
+| `1` – `9` | Pick an animation |
+| `N` | Next animation |
+| `A` | Auto-switch on/off |
+| `Space` | Pause/resume |
+| `R` | Faster |
+| `F` | Slower |
+| `X` | Restart the animation |
+| `Q` / `Esc` | Quit |
+
+## custom animations
+1. make a folder named "animations" in the same directory as the `terminal_dots.py` file
+2. download a [template](https://github.com/Shadowniko1/terminal-dots/blob/main/animations/smile.json) and customize it if u want
+3. click on ``8`` while running the app or on `8-∞`
+4. try things out and enjoy!
