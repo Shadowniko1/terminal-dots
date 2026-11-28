@@ -14,7 +14,7 @@
 1. install it from [releases](https://github.com/Shadowniko1/terminal-dots/releases)
 2. open your terminal
 3. direct into the directory where its installed
-4. run ```python terminal_dots.py```
+4. run ```python terminal_dots.1.1.py```
 
 ## usage & key-binds
 you can use it as you want, u can modify&customize it as u want and if u want
